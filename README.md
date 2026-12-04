@@ -10,3 +10,7 @@ Developer A is learning Git.
 
 
 Developer C is learning Git.
+
+
+#Projects
+More software engineering projects will be added here.
