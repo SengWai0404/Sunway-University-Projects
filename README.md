@@ -9,3 +9,4 @@ Developer B is learning Git.
 Developer A is learning Git.
 
 
+Developer C is learning Git.
