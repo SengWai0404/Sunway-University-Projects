@@ -4,5 +4,8 @@ A collection of projects developed during my Software Engineering degree at Sunw
 
 
 
+
 Developer B is learning Git.
+Developer A is learning Git.
+
 
