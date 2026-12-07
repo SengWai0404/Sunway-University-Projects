@@ -20,3 +20,6 @@ More software engineering projects will be added here.
 
 #Profile 
 Profile feature will be developed here.
+
+#Search
+Users will be able to search for projects.
