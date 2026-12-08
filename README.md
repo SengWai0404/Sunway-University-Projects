@@ -26,3 +26,7 @@ Users will be able to search for projects.
 
 #Notifications 
 Users will receive notifications about project updates.
+
+#Dashboard
+Users will have a dashboard feature to view their activity.
+
