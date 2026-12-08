@@ -23,3 +23,6 @@ Profile feature will be developed here.
 
 #Search
 Users will be able to search for projects.
+
+#Notifications 
+Users will receive notifications about project updates.
